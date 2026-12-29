@@ -1,4 +1,7 @@
 package hogwarts;
+/**
+ * @author Selim Vural (s31368)
+ */
 import java.time.LocalDate;
 
 public class Reservation {

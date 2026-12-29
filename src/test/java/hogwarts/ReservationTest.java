@@ -1,4 +1,7 @@
 package hogwarts;
+/**
+ * @author Selim Vural (s31368)
+ */
 import org.junit.Test;
 import java.time.LocalDate;
 import static org.junit.Assert.*;
